@@ -29,6 +29,30 @@ Pull requests welcome! Note: end a line with two spaces to force a line break.
   Seongmin Lee, Yaoxuan Wu, Miryung Kim             
   ([arXiv](https://arxiv.org/abs/2607.09072))             
 
+* **Ephyra: A Property-Based Testing Framework for the LLM Era** (FPBT 2027)             
+  Alperen Keles             
+
+* **Explore and Enumerate: Deterministic Property-Based Testing for CI/CD** (FPBT 2027)             
+  Enrico Magnago, Gustavo Petri, Nouraldin Jaber             
+
+* **Generating Well-Typed Strata Programs, Correctly (Experience Report)** (FPBT 2027)             
+  Ernest Ng, Joshua M. Cohen, Michael Hicks             
+
+* **Hegel: Universal Property-Based Testing** (FPBT 2027)             
+  Ethan Chou, David R. MacIver, Liam DeVoe, River Keefer, Lorenz Bauer, Esau Rodriguez             
+
+* **Making Generator Coverage Explicit** (FPBT 2027)             
+  Zhe Zhou, Benjamin Delaware, Suresh Jagannathan             
+
+* **Quick-checking Markov Chain Monte Carlo with Knowledge Compilation** (FPBT 2027)             
+  Sam Stites, Steven Holtzen             
+
+* **Test, Check, Verify: Contracts as a Unified Interface** (FPBT 2027)             
+  Cameron Moy             
+
+* **The Typed Choice Sequence as a Foundation for Property-based Testing** (FPBT 2027)             
+  Liam DeVoe, Zac Hatfield-Dodds, Jonathan Bell             
+
 ### 2026
 
 * **Foundational Multi-Modal Program Verifiers** (POPL 2026)            
