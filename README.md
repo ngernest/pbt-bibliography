@@ -31,12 +31,14 @@ Pull requests welcome! Note: end a line with two spaces to force a line break.
 
 * **Ephyra: A Property-Based Testing Framework for the LLM Era** (FPBT 2027)             
   Alperen Keles             
+  ([arXiv](https://arxiv.org/abs/2611.23282))             
 
 * **Explore and Enumerate: Deterministic Property-Based Testing for CI/CD** (FPBT 2027)             
   Enrico Magnago, Gustavo Petri, Nouraldin Jaber             
 
 * **Generating Well-Typed Strata Programs, Correctly (Experience Report)** (FPBT 2027)             
   Ernest Ng, Joshua M. Cohen, Michael Hicks             
+  ([pdf](https://ngernest.github.io/pdfs/fpbt27_strata_generators_paper.pdf))             
 
 * **Hegel: Universal Property-Based Testing** (FPBT 2027)             
   Ethan Chou, David R. MacIver, Liam DeVoe, River Keefer, Lorenz Bauer, Esau Rodriguez             
