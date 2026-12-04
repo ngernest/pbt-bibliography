@@ -52,8 +52,9 @@ Pull requests welcome! Note: end a line with two spaces to force a line break.
 * **Test, Check, Verify: Contracts as a Unified Interface** (FPBT 2027)             
   Cameron Moy             
 
-* **The Typed Choice Sequence as a Foundation for Property-based Testing** (FPBT 2027)             
-  Liam DeVoe, Zac Hatfield-Dodds, Jonathan Bell             
+* **The Typed Choice Sequence as a Foundation for Property-based Testing** (FPBT 2027)              
+  Liam DeVoe, Zac Hatfield-Dodds, Jonathan Bell      
+  ([pdf](https://tybug.dev/static/typed_choice_sequence.pdf))                
 
 ### 2026
 
